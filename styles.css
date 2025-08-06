@@ -1,0 +1,131 @@
+/* styles.css */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333;
+    padding: 1rem 2rem;
+    color: white;
+}
+
+.site-title h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+.search-box input {
+    padding: 0.5rem;
+    font-size: 1rem;
+}
+
+.subtitle {
+    background-color: #444;
+    color: white;
+    padding: 0.5rem 2rem;
+    margin: 0;
+    font-style: italic;
+}
+
+.banner img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.welcome {
+    padding: 2rem;
+    text-align: center;
+    background-color: #f8f8f8;
+}
+
+.image-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 2rem;
+    gap: 1rem;
+}
+
+.gallery-item {
+    flex: 1 1 30%;
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.caption {
+    position: absolute;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.5);
+    width: 100%;
+    padding: 0.5rem;
+    text-align: center;
+}
+
+.caption.top {
+    top: 0;
+}
+.caption.center {
+    top: 50%;
+    transform: translateY(-50%);
+}
+.caption.bottom {
+    bottom: 0;
+}
+
+.content-section {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 2rem;
+}
+
+.content-section.reverse {
+    flex-direction: row-reverse;
+}
+
+.content-image img {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 10px;
+}
+
+.content-text {
+    flex: 1;
+    padding: 1rem;
+}
+
+.project {
+    padding: 1rem 2rem;
+    background-color: #fff3e0;
+    border-top: 1px solid #ccc;
+}
+
+.project a {
+    color: #0044cc;
+    text-decoration: none;
+}
+
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
+
+footer a {
+    color: #66b2ff;
+    margin: 0 10px;
+    text-decoration: none;
+}
